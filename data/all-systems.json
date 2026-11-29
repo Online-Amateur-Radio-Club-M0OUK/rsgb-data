@@ -28715,30 +28715,6 @@
       }
     },
     {
-      "id": 6036,
-      "fac": true,
-      "type": "AG",
-      "status": "NOT OPERATIONAL",
-      "keeperCallsign": "M0VTK",
-      "town": "BARMOUTH",
-      "modeCodes": [
-        "A"
-      ],
-      "tx": 430012500,
-      "repeater": "MB7IBN",
-      "rx": 430012500,
-      "ctcss": 110.9,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO72WS",
-      "dbwErp": 7,
-      "extraDetails": {
-        "ngr": "SH5921",
-        "antennaHeight": 5,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 6037,
       "fac": true,
       "type": "DM",
@@ -44178,12 +44154,13 @@
       "id": 7051,
       "fac": true,
       "type": "DG",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "M7JUT",
       "town": "LAVENDON",
       "modeCodes": [
         "M:15",
-        "N"
+        "N",
+        "P"
       ],
       "tx": 144900000,
       "repeater": "MB6CR",
@@ -44227,15 +44204,15 @@
       "id": 7053,
       "fac": true,
       "type": "DG",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "M0VTK",
       "town": "TAL Y BONT",
       "modeCodes": [
         "F"
       ],
-      "tx": 431087500,
+      "tx": 431100000,
       "repeater": "MB6DW",
-      "rx": 431087500,
+      "rx": 431100000,
       "ctcss": 0,
       "txbw": 12.5,
       "band": "70CM",
