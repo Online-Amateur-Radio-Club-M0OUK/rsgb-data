@@ -21413,7 +21413,7 @@
     },
     {
       "id": 5295,
-      "fac": false,
+      "fac": true,
       "type": "AV",
       "status": "OPERATIONAL",
       "keeperCallsign": "G8MGP",
