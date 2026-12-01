@@ -9885,12 +9885,12 @@
       "ctcss": 0,
       "txbw": 12.5,
       "band": "70CM",
-      "locator": "IO83",
+      "locator": "IO83TP",
       "dbwErp": 11,
       "extraDetails": {
         "ngr": "SD7716",
-        "antennaHeight": 0,
-        "polarisation": ""
+        "antennaHeight": 10,
+        "polarisation": "V"
       }
     },
     {
@@ -41013,30 +41013,6 @@
       }
     },
     {
-      "id": 6887,
-      "fac": true,
-      "type": "AP",
-      "status": "NOT OPERATIONAL",
-      "keeperCallsign": "M1CMN",
-      "town": "FOLKESTONE",
-      "modeCodes": [
-        "X"
-      ],
-      "tx": 144800000,
-      "repeater": "MB7UAC",
-      "rx": 144800000,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "2M",
-      "locator": "JO01OC",
-      "dbwErp": 10,
-      "extraDetails": {
-        "ngr": "TR2437",
-        "antennaHeight": 8,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 6889,
       "fac": true,
       "type": "DM",
@@ -43962,7 +43938,7 @@
       "id": 7040,
       "fac": true,
       "type": "AG",
-      "status": "NOT OPERATIONAL",
+      "status": "REDUCED OUTPUT",
       "keeperCallsign": "2E0JML",
       "town": "EDMONDSLEY",
       "modeCodes": [
