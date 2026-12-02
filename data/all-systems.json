@@ -5997,30 +5997,6 @@
       }
     },
     {
-      "id": 2452,
-      "fac": true,
-      "type": "DV",
-      "status": "OPERATIONAL",
-      "keeperCallsign": "G1XCC",
-      "town": "LEEDS",
-      "modeCodes": [
-        "M:2"
-      ],
-      "tx": 439662500,
-      "repeater": "GB7LE",
-      "rx": 430662500,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO93FU",
-      "dbwErp": 11.7,
-      "extraDetails": {
-        "ngr": "SE3039",
-        "antennaHeight": 37,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 2487,
       "fac": true,
       "type": "DM",
@@ -9865,30 +9841,6 @@
       "dbwErp": 7,
       "extraDetails": {
         "ngr": "ST1586",
-        "antennaHeight": 10,
-        "polarisation": "V"
-      }
-    },
-    {
-      "id": 3670,
-      "fac": true,
-      "type": "DV",
-      "status": "OPERATIONAL",
-      "keeperCallsign": "G1XCC",
-      "town": "BURY",
-      "modeCodes": [
-        "M:2"
-      ],
-      "tx": 439737500,
-      "repeater": "GB7MR",
-      "rx": 430737500,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO83TP",
-      "dbwErp": 11,
-      "extraDetails": {
-        "ngr": "SD7716",
         "antennaHeight": 10,
         "polarisation": "V"
       }
@@ -21051,7 +21003,7 @@
     },
     {
       "id": 5258,
-      "fac": false,
+      "fac": true,
       "type": "DM",
       "status": "NOT OPERATIONAL",
       "keeperCallsign": "M0JDN",
@@ -21067,7 +21019,7 @@
       "txbw": 12.5,
       "band": "70CM",
       "locator": "JO00FU",
-      "dbwErp": 12.1,
+      "dbwErp": 14,
       "extraDetails": {
         "ngr": "TQ7408",
         "antennaHeight": 8,
@@ -24267,7 +24219,7 @@
       "id": 5576,
       "fac": true,
       "type": "DG",
-      "status": "OPERATIONAL",
+      "status": "NOT OPERATIONAL",
       "keeperCallsign": "GM4CCN",
       "town": "DULNAIN BRIDGE",
       "modeCodes": [
@@ -38876,7 +38828,7 @@
       "fac": true,
       "type": "AG",
       "status": "OPERATIONAL",
-      "keeperCallsign": "G4CSX",
+      "keeperCallsign": "G6SDX",
       "town": "PRESTON",
       "modeCodes": [
         "A"
