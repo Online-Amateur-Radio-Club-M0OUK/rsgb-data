@@ -5997,6 +5997,30 @@
       }
     },
     {
+      "id": 2452,
+      "fac": true,
+      "type": "DV",
+      "status": "OPERATIONAL",
+      "keeperCallsign": "G1XCC",
+      "town": "LEEDS",
+      "modeCodes": [
+        "M:2"
+      ],
+      "tx": 439662500,
+      "repeater": "GB7LE",
+      "rx": 430662500,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "70CM",
+      "locator": "IO93",
+      "dbwErp": 11.7,
+      "extraDetails": {
+        "ngr": "SE3039",
+        "antennaHeight": 0,
+        "polarisation": ""
+      }
+    },
+    {
       "id": 2487,
       "fac": true,
       "type": "DM",
@@ -7538,30 +7562,6 @@
       }
     },
     {
-      "id": 2978,
-      "fac": true,
-      "type": "DV",
-      "status": "NOT OPERATIONAL",
-      "keeperCallsign": "M0WTX",
-      "town": "MOLD",
-      "modeCodes": [
-        "F"
-      ],
-      "tx": 439475000,
-      "repeater": "GB7YZ",
-      "rx": 430475000,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO83JE",
-      "dbwErp": 14,
-      "extraDetails": {
-        "ngr": "SJ2166",
-        "antennaHeight": 7,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 2987,
       "fac": true,
       "type": "DV",
@@ -8835,32 +8835,6 @@
       }
     },
     {
-      "id": 3343,
-      "fac": false,
-      "type": "DV",
-      "status": "OPERATIONAL",
-      "keeperCallsign": "G7NEH",
-      "town": "TARVIN",
-      "modeCodes": [
-        "D",
-        "M:3",
-        "F"
-      ],
-      "tx": 439512500,
-      "repeater": "GB7WX",
-      "rx": 430512500,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO83OE",
-      "dbwErp": 10.4,
-      "extraDetails": {
-        "ngr": "SJ4866",
-        "antennaHeight": 4,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 3354,
       "fac": true,
       "type": "DV",
@@ -9843,6 +9817,30 @@
         "ngr": "ST1586",
         "antennaHeight": 10,
         "polarisation": "V"
+      }
+    },
+    {
+      "id": 3670,
+      "fac": true,
+      "type": "DV",
+      "status": "OPERATIONAL",
+      "keeperCallsign": "G1XCC",
+      "town": "BURY",
+      "modeCodes": [
+        "M:2"
+      ],
+      "tx": 439737500,
+      "repeater": "GB7MR",
+      "rx": 430737500,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "70CM",
+      "locator": "IO83",
+      "dbwErp": 11,
+      "extraDetails": {
+        "ngr": "SD7716",
+        "antennaHeight": 0,
+        "polarisation": ""
       }
     },
     {
@@ -14178,9 +14176,9 @@
     },
     {
       "id": 4373,
-      "fac": false,
+      "fac": true,
       "type": "DM",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "GW0WZZ",
       "town": "WREXHAM",
       "modeCodes": [
@@ -14203,7 +14201,7 @@
     },
     {
       "id": 4374,
-      "fac": false,
+      "fac": true,
       "type": "DM",
       "status": "OPERATIONAL",
       "keeperCallsign": "GW0WZZ",
