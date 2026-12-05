@@ -1602,7 +1602,7 @@
       "id": 794,
       "fac": true,
       "type": "AV",
-      "status": "OPERATIONAL",
+      "status": "NOT OPERATIONAL",
       "keeperCallsign": "G4EPX",
       "town": "FARNHAM",
       "modeCodes": [
@@ -25072,7 +25072,7 @@
       "id": 5662,
       "fac": true,
       "type": "DG",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "M1CYR",
       "town": "CANNOCK",
       "modeCodes": [
@@ -43888,7 +43888,7 @@
       "id": 7040,
       "fac": true,
       "type": "AG",
-      "status": "REDUCED OUTPUT",
+      "status": "NOT OPERATIONAL",
       "keeperCallsign": "2E0JML",
       "town": "EDMONDSLEY",
       "modeCodes": [
@@ -44315,6 +44315,30 @@
       "dbwErp": 10,
       "extraDetails": {
         "ngr": "SO8984",
+        "antennaHeight": 0,
+        "polarisation": ""
+      }
+    },
+    {
+      "id": 7064,
+      "fac": true,
+      "type": "DG",
+      "status": "NOT OPERATIONAL",
+      "keeperCallsign": "M0GET",
+      "town": "WORKSOP",
+      "modeCodes": [
+        "F"
+      ],
+      "tx": 144912500,
+      "repeater": "MB6GT",
+      "rx": 144912500,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "2M",
+      "locator": "IO93",
+      "dbwErp": 7,
+      "extraDetails": {
+        "ngr": "SK5879",
         "antennaHeight": 0,
         "polarisation": ""
       }
