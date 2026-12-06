@@ -8449,7 +8449,7 @@
     },
     {
       "id": 3244,
-      "fac": false,
+      "fac": true,
       "type": "DV",
       "status": "OPERATIONAL",
       "keeperCallsign": "G4VZO",
@@ -8464,7 +8464,7 @@
       "txbw": 12.5,
       "band": "70CM",
       "locator": "IO82",
-      "dbwErp": 13,
+      "dbwErp": 14,
       "extraDetails": {
         "ngr": "SO9193",
         "antennaHeight": 0,
@@ -23531,30 +23531,6 @@
         "ngr": "NZ3157",
         "antennaHeight": 10,
         "polarisation": "V"
-      }
-    },
-    {
-      "id": 5509,
-      "fac": true,
-      "type": "DG",
-      "status": "OPERATIONAL",
-      "keeperCallsign": "M7LBI",
-      "town": "WARRINGTON",
-      "modeCodes": [
-        "F"
-      ],
-      "tx": 431150000,
-      "repeater": "M7LBI",
-      "rx": 431150000,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO83",
-      "dbwErp": 7,
-      "extraDetails": {
-        "ngr": "SJ5688",
-        "antennaHeight": 0,
-        "polarisation": ""
       }
     },
     {
@@ -43166,7 +43142,7 @@
       "id": 7009,
       "fac": true,
       "type": "PX",
-      "status": "OPERATIONAL",
+      "status": "NOT OPERATIONAL",
       "keeperCallsign": "GM4CXF",
       "town": "TROON",
       "modeCodes": [
@@ -44341,6 +44317,54 @@
         "ngr": "SK5879",
         "antennaHeight": 0,
         "polarisation": ""
+      }
+    },
+    {
+      "id": 7065,
+      "fac": true,
+      "type": "DG",
+      "status": "NOT OPERATIONAL",
+      "keeperCallsign": "G3LJL",
+      "town": "PRESTON",
+      "modeCodes": [
+        "M:1"
+      ],
+      "tx": 144825000,
+      "repeater": "G3LJL",
+      "rx": 144825000,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "2M",
+      "locator": "IO83QR",
+      "dbwErp": 7,
+      "extraDetails": {
+        "ngr": "SD5724",
+        "antennaHeight": 5,
+        "polarisation": "V"
+      }
+    },
+    {
+      "id": 7066,
+      "fac": true,
+      "type": "DG",
+      "status": "NOT OPERATIONAL",
+      "keeperCallsign": "M7LBI",
+      "town": "WARRINGTON",
+      "modeCodes": [
+        "F"
+      ],
+      "tx": 431150000,
+      "repeater": "MB6WA",
+      "rx": 431150000,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "70CM",
+      "locator": "IO83QJ",
+      "dbwErp": 7,
+      "extraDetails": {
+        "ngr": "SJ5688",
+        "antennaHeight": 8,
+        "polarisation": "V"
       }
     }
   ]
