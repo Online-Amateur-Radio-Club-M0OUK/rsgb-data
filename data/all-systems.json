@@ -8960,7 +8960,7 @@
       "id": 3369,
       "fac": true,
       "type": "DV",
-      "status": "REDUCED OUTPUT",
+      "status": "OPERATIONAL",
       "keeperCallsign": "G4MYS",
       "town": "SOUTHAMPTON",
       "modeCodes": [
@@ -40153,7 +40153,7 @@
       "id": 6843,
       "fac": true,
       "type": "DG",
-      "status": "OPERATIONAL",
+      "status": "NOT OPERATIONAL",
       "keeperCallsign": "M0UNC",
       "town": "LEICESTER",
       "modeCodes": [
@@ -40323,7 +40323,7 @@
       "id": 6853,
       "fac": true,
       "type": "AV",
-      "status": "REDUCED OUTPUT",
+      "status": "OPERATIONAL",
       "keeperCallsign": "M0CSN",
       "town": "DUKINFIELD ",
       "modeCodes": [
@@ -41275,30 +41275,6 @@
       "extraDetails": {
         "ngr": "SD6702",
         "antennaHeight": 12,
-        "polarisation": "V"
-      }
-    },
-    {
-      "id": 6912,
-      "fac": true,
-      "type": "AG",
-      "status": "NOT OPERATIONAL",
-      "keeperCallsign": "G5SCR",
-      "town": "SUTTON IN ASHFIELD",
-      "modeCodes": [
-        "A"
-      ],
-      "tx": 70387500,
-      "repeater": "MB7IFC",
-      "rx": 70387500,
-      "ctcss": 71.9,
-      "txbw": 12.5,
-      "band": "4M",
-      "locator": "IO93JC",
-      "dbwErp": 7,
-      "extraDetails": {
-        "ngr": "SK5058",
-        "antennaHeight": 6,
         "polarisation": "V"
       }
     },
@@ -44323,7 +44299,7 @@
       "id": 7065,
       "fac": true,
       "type": "DG",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "G3LJL",
       "town": "PRESTON",
       "modeCodes": [
