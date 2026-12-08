@@ -8325,30 +8325,6 @@
       }
     },
     {
-      "id": 3213,
-      "fac": true,
-      "type": "AV",
-      "status": "NOT OPERATIONAL",
-      "keeperCallsign": "GW6TKK",
-      "town": "FISHGUARD",
-      "modeCodes": [
-        "A"
-      ],
-      "tx": 430912500,
-      "repeater": "GB3UP",
-      "rx": 438512500,
-      "ctcss": 94.8,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO71MX",
-      "dbwErp": 8.5,
-      "extraDetails": {
-        "ngr": "SM9536",
-        "antennaHeight": 10,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 3231,
       "fac": true,
       "type": "DM",
@@ -18333,7 +18309,7 @@
       "id": 4994,
       "fac": true,
       "type": "DG",
-      "status": "OPERATIONAL",
+      "status": "NOT OPERATIONAL",
       "keeperCallsign": "M1AVB",
       "town": "AXMINSTER",
       "modeCodes": [
@@ -20949,30 +20925,6 @@
         "ngr": "NK1245",
         "antennaHeight": 0,
         "polarisation": ""
-      }
-    },
-    {
-      "id": 5251,
-      "fac": false,
-      "type": "DV",
-      "status": "OPERATIONAL",
-      "keeperCallsign": "M1CGI",
-      "town": "CHORLEY",
-      "modeCodes": [
-        "M:10"
-      ],
-      "tx": 439575000,
-      "repeater": "GB7HY",
-      "rx": 430575000,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO83QQ",
-      "dbwErp": 10,
-      "extraDetails": {
-        "ngr": "SD6119",
-        "antennaHeight": 6,
-        "polarisation": "V"
       }
     },
     {
@@ -43768,7 +43720,7 @@
       "id": 7037,
       "fac": true,
       "type": "AG",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "M7HQU",
       "town": "BOURNEMOUTH",
       "modeCodes": [
@@ -44224,6 +44176,30 @@
       }
     },
     {
+      "id": 7061,
+      "fac": true,
+      "type": "TV",
+      "status": "NOT OPERATIONAL",
+      "keeperCallsign": "GW7BZY",
+      "town": "CAERNARFON",
+      "modeCodes": [
+        "T"
+      ],
+      "tx": 1304000000,
+      "repeater": "GB3UV",
+      "rx": 437000000,
+      "ctcss": 0,
+      "txbw": 1200,
+      "band": "23CM",
+      "locator": "IO73",
+      "dbwErp": 14,
+      "extraDetails": {
+        "ngr": "SH4853",
+        "antennaHeight": 0,
+        "polarisation": ""
+      }
+    },
+    {
       "id": 7062,
       "fac": true,
       "type": "PX",
@@ -44323,7 +44299,7 @@
       "id": 7066,
       "fac": true,
       "type": "DG",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "M7LBI",
       "town": "WARRINGTON",
       "modeCodes": [
