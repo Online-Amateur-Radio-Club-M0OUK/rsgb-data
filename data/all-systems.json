@@ -30145,30 +30145,6 @@
       }
     },
     {
-      "id": 6178,
-      "fac": true,
-      "type": "PX",
-      "status": "NOT OPERATIONAL",
-      "keeperCallsign": "M0JQQ",
-      "town": "ELLINGTON",
-      "modeCodes": [
-        "X"
-      ],
-      "tx": 144937500,
-      "repeater": "GB7AAX",
-      "rx": 144937500,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "2M",
-      "locator": "IO95FF",
-      "dbwErp": 14,
-      "extraDetails": {
-        "ngr": "NZ2791",
-        "antennaHeight": 5,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 6179,
       "fac": true,
       "type": "AP",
