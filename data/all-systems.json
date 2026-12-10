@@ -12363,30 +12363,6 @@
       }
     },
     {
-      "id": 4118,
-      "fac": true,
-      "type": "DG",
-      "status": "OPERATIONAL",
-      "keeperCallsign": "2E0KCL",
-      "town": "RINGWOOD",
-      "modeCodes": [
-        "F"
-      ],
-      "tx": 144812500,
-      "repeater": "MB6RI",
-      "rx": 144812500,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "2M",
-      "locator": "IO90CU",
-      "dbwErp": 7,
-      "extraDetails": {
-        "ngr": "SU1504",
-        "antennaHeight": 8,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 4119,
       "fac": false,
       "type": "DM",
@@ -20929,7 +20905,7 @@
     },
     {
       "id": 5254,
-      "fac": false,
+      "fac": true,
       "type": "DV",
       "status": "OPERATIONAL",
       "keeperCallsign": "M0TWS",
