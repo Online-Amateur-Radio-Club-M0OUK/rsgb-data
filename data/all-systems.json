@@ -14469,7 +14469,7 @@
     },
     {
       "id": 4418,
-      "fac": false,
+      "fac": true,
       "type": "DV",
       "status": "OPERATIONAL",
       "keeperCallsign": "M0GUY",
@@ -14485,7 +14485,7 @@
       "txbw": 12.5,
       "band": "70CM",
       "locator": "IO91PP",
-      "dbwErp": 13,
+      "dbwErp": 14,
       "extraDetails": {
         "ngr": "SU8994",
         "antennaHeight": 5,
@@ -20901,6 +20901,30 @@
         "ngr": "NK1245",
         "antennaHeight": 0,
         "polarisation": ""
+      }
+    },
+    {
+      "id": 5251,
+      "fac": false,
+      "type": "DV",
+      "status": "CLOSED DOWN",
+      "keeperCallsign": "M1CGI",
+      "town": "CHORLEY",
+      "modeCodes": [
+        "M:10"
+      ],
+      "tx": 439575000,
+      "repeater": "GB7HY",
+      "rx": 430575000,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "70CM",
+      "locator": "IO83QQ",
+      "dbwErp": 10,
+      "extraDetails": {
+        "ngr": "SD6119",
+        "antennaHeight": 6,
+        "polarisation": "V"
       }
     },
     {
@@ -42825,30 +42849,6 @@
       }
     },
     {
-      "id": 6998,
-      "fac": true,
-      "type": "AG",
-      "status": "NOT OPERATIONAL",
-      "keeperCallsign": "M9LCB",
-      "town": "DONCASTER",
-      "modeCodes": [
-        "A"
-      ],
-      "tx": 430012500,
-      "repeater": "MB7IDO",
-      "rx": 430012500,
-      "ctcss": 71.9,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO93JM",
-      "dbwErp": 7,
-      "extraDetails": {
-        "ngr": "SE5504",
-        "antennaHeight": 7,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 6999,
       "fac": true,
       "type": "DM",
@@ -44203,7 +44203,7 @@
       "id": 7064,
       "fac": true,
       "type": "DG",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "M0GET",
       "town": "WORKSOP",
       "modeCodes": [
@@ -44268,6 +44268,30 @@
       "extraDetails": {
         "ngr": "SJ5688",
         "antennaHeight": 8,
+        "polarisation": "V"
+      }
+    },
+    {
+      "id": 7067,
+      "fac": true,
+      "type": "AG",
+      "status": "NOT OPERATIONAL",
+      "keeperCallsign": "G1JFL",
+      "town": "STOKE-ON-TRENT ",
+      "modeCodes": [
+        "A"
+      ],
+      "tx": 430012500,
+      "repeater": "MB7ITK",
+      "rx": 430012500,
+      "ctcss": 71.9,
+      "txbw": 12.5,
+      "band": "70CM",
+      "locator": "IO83UB",
+      "dbwErp": 7,
+      "extraDetails": {
+        "ngr": "SJ8253",
+        "antennaHeight": 7,
         "polarisation": "V"
       }
     }
