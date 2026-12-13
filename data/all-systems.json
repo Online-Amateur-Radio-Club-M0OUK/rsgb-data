@@ -9313,7 +9313,7 @@
       "locator": "IO74",
       "dbwErp": 7,
       "extraDetails": {
-        "ngr": "IJ3988",
+        "ngr": "IJ3485",
         "antennaHeight": 0,
         "polarisation": ""
       }
@@ -42752,30 +42752,6 @@
       }
     },
     {
-      "id": 6993,
-      "fac": true,
-      "type": "AG",
-      "status": "OPERATIONAL",
-      "keeperCallsign": "M8CUB",
-      "town": "HUNTINGDON",
-      "modeCodes": [
-        "A"
-      ],
-      "tx": 145237500,
-      "repeater": "M8CUB",
-      "rx": 145237500,
-      "ctcss": 94.8,
-      "txbw": 12.5,
-      "band": "2M",
-      "locator": "IO92WI",
-      "dbwErp": 7,
-      "extraDetails": {
-        "ngr": "TL2873",
-        "antennaHeight": 7,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 6994,
       "fac": true,
       "type": "DM",
@@ -44267,6 +44243,54 @@
       "dbwErp": 7,
       "extraDetails": {
         "ngr": "SJ8253",
+        "antennaHeight": 7,
+        "polarisation": "V"
+      }
+    },
+    {
+      "id": 7068,
+      "fac": true,
+      "type": "PX",
+      "status": "NOT OPERATIONAL",
+      "keeperCallsign": "M9RLD",
+      "town": "HEMEL HEMPSTEAD",
+      "modeCodes": [
+        "X"
+      ],
+      "tx": 432625000,
+      "repeater": "GB7HEM",
+      "rx": 432625000,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "70CM",
+      "locator": "IO91",
+      "dbwErp": 10,
+      "extraDetails": {
+        "ngr": "TL0606",
+        "antennaHeight": 0,
+        "polarisation": ""
+      }
+    },
+    {
+      "id": 7069,
+      "fac": true,
+      "type": "AG",
+      "status": "OPERATIONAL",
+      "keeperCallsign": "M8CUB",
+      "town": "HUNTINGDON",
+      "modeCodes": [
+        "A"
+      ],
+      "tx": 145237500,
+      "repeater": "MB7IAF",
+      "rx": 145237500,
+      "ctcss": 94.8,
+      "txbw": 12.5,
+      "band": "2M",
+      "locator": "IO92WI",
+      "dbwErp": 7,
+      "extraDetails": {
+        "ngr": "TL2873",
         "antennaHeight": 7,
         "polarisation": "V"
       }
