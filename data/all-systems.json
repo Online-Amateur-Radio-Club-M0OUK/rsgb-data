@@ -1553,7 +1553,7 @@
       "id": 788,
       "fac": true,
       "type": "DM",
-      "status": "OPERATIONAL",
+      "status": "NOT OPERATIONAL",
       "keeperCallsign": "GM0MZB",
       "town": "STIRLING",
       "modeCodes": [
