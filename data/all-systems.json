@@ -19949,7 +19949,7 @@
       "repeater": "GB7WOK",
       "rx": 432625000,
       "ctcss": 0,
-      "txbw": 25,
+      "txbw": 12.5,
       "band": "70CM",
       "locator": "IO91",
       "dbwErp": 14,
@@ -21879,7 +21879,7 @@
       "repeater": "GB7RDG",
       "rx": 432625000,
       "ctcss": 0,
-      "txbw": 25,
+      "txbw": 12.5,
       "band": "70CM",
       "locator": "IO91LK",
       "dbwErp": 14,
@@ -24993,30 +24993,6 @@
       "extraDetails": {
         "ngr": "SP7762",
         "antennaHeight": 4,
-        "polarisation": "V"
-      }
-    },
-    {
-      "id": 5662,
-      "fac": true,
-      "type": "DG",
-      "status": "OPERATIONAL",
-      "keeperCallsign": "M1CYR",
-      "town": "CANNOCK",
-      "modeCodes": [
-        "F"
-      ],
-      "tx": 431125000,
-      "repeater": "MB6KS",
-      "rx": 431125000,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO92AQ",
-      "dbwErp": 7,
-      "extraDetails": {
-        "ngr": "SK0010",
-        "antennaHeight": 12,
         "polarisation": "V"
       }
     },
