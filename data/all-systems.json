@@ -14975,30 +14975,6 @@
       }
     },
     {
-      "id": 4483,
-      "fac": true,
-      "type": "DV",
-      "status": "NOT OPERATIONAL",
-      "keeperCallsign": "GM7GDE",
-      "town": "GLASGOW",
-      "modeCodes": [
-        "F"
-      ],
-      "tx": 439775000,
-      "repeater": "GB7CS",
-      "rx": 430775000,
-      "ctcss": 0,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO75VU",
-      "dbwErp": 14,
-      "extraDetails": {
-        "ngr": "NS5965",
-        "antennaHeight": 72,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 4485,
       "fac": true,
       "type": "AP",
@@ -44268,6 +44244,30 @@
       "extraDetails": {
         "ngr": "TL2873",
         "antennaHeight": 7,
+        "polarisation": "V"
+      }
+    },
+    {
+      "id": 7070,
+      "fac": true,
+      "type": "PX",
+      "status": "OPERATIONAL",
+      "keeperCallsign": "G3AGM",
+      "town": "SAFFRON WALDEN",
+      "modeCodes": [
+        "X"
+      ],
+      "tx": 432675000,
+      "repeater": "GB7AGM",
+      "rx": 432675000,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "70CM",
+      "locator": "JO01BX",
+      "dbwErp": 14,
+      "extraDetails": {
+        "ngr": "TL4631",
+        "antennaHeight": 9,
         "polarisation": "V"
       }
     }
