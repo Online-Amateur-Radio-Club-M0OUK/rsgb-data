@@ -43844,9 +43844,7 @@
       "keeperCallsign": "M7JUT",
       "town": "LAVENDON",
       "modeCodes": [
-        "M:15",
-        "N",
-        "P"
+        "M:15"
       ],
       "tx": 144900000,
       "repeater": "MB6CR",
