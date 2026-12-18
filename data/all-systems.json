@@ -1257,7 +1257,11 @@
       "band": "2M",
       "locator": "IO64FI",
       "dbwErp": 14,
-      "extraDetails": null
+      "extraDetails": {
+        "ngr": "IH3045",
+        "antennaHeight": 30,
+        "polarisation": "V"
+      }
     },
     {
       "id": 744,
@@ -1553,7 +1557,7 @@
       "id": 788,
       "fac": true,
       "type": "DM",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "GM0MZB",
       "town": "STIRLING",
       "modeCodes": [
@@ -21647,7 +21651,11 @@
       "band": "70CM",
       "locator": "IO64XN",
       "dbwErp": 14,
-      "extraDetails": null
+      "extraDetails": {
+        "ngr": "IJ2468",
+        "antennaHeight": 12,
+        "polarisation": "V"
+      }
     },
     {
       "id": 5321,
@@ -32824,7 +32832,11 @@
       "band": "70CM",
       "locator": "I065PE",
       "dbwErp": 14,
-      "extraDetails": null
+      "extraDetails": {
+        "ngr": "IC8138",
+        "antennaHeight": 6,
+        "polarisation": "V"
+      }
     },
     {
       "id": 6375,
@@ -33158,7 +33170,11 @@
       "band": "40M",
       "locator": "IO65RB",
       "dbwErp": 14,
-      "extraDetails": null
+      "extraDetails": {
+        "ngr": "IC9425",
+        "antennaHeight": 3,
+        "polarisation": "H"
+      }
     },
     {
       "id": 6402,
@@ -33468,7 +33484,11 @@
       "band": "2M",
       "locator": "IO65RB",
       "dbwErp": 14,
-      "extraDetails": null
+      "extraDetails": {
+        "ngr": "IC9425",
+        "antennaHeight": 6,
+        "polarisation": "V"
+      }
     },
     {
       "id": 6424,
@@ -37445,7 +37465,11 @@
       "band": "70CM",
       "locator": "IO64QS",
       "dbwErp": 7,
-      "extraDetails": null
+      "extraDetails": {
+        "ngr": "IH9090",
+        "antennaHeight": 7,
+        "polarisation": "V"
+      }
     },
     {
       "id": 6684,
@@ -40313,7 +40337,11 @@
       "band": "70CM",
       "locator": "IO65QA",
       "dbwErp": 7,
-      "extraDetails": null
+      "extraDetails": {
+        "ngr": "IC8621",
+        "antennaHeight": 8,
+        "polarisation": "V"
+      }
     },
     {
       "id": 6859,
@@ -40696,7 +40724,11 @@
       "band": "2M",
       "locator": "IO65PE",
       "dbwErp": 7,
-      "extraDetails": null
+      "extraDetails": {
+        "ngr": "IC8436",
+        "antennaHeight": 8,
+        "polarisation": "V"
+      }
     },
     {
       "id": 6882,
@@ -42218,7 +42250,11 @@
       "band": "2M",
       "locator": "I065PE",
       "dbwErp": 14,
-      "extraDetails": null
+      "extraDetails": {
+        "ngr": "IC8138",
+        "antennaHeight": 6,
+        "polarisation": "V"
+      }
     },
     {
       "id": 6963,
@@ -42262,7 +42298,11 @@
       "band": "2M",
       "locator": "I065PE",
       "dbwErp": 14,
-      "extraDetails": null
+      "extraDetails": {
+        "ngr": "IC8138",
+        "antennaHeight": 6,
+        "polarisation": "V"
+      }
     },
     {
       "id": 6965,
@@ -44207,11 +44247,11 @@
       "modeCodes": [
         "X"
       ],
-      "tx": 432625000,
+      "tx": 430200000,
       "repeater": "GB7HEM",
-      "rx": 432625000,
+      "rx": 430200000,
       "ctcss": 0,
-      "txbw": 12.5,
+      "txbw": 25,
       "band": "70CM",
       "locator": "IO91",
       "dbwErp": 10,
