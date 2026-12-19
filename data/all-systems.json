@@ -44308,6 +44308,30 @@
         "antennaHeight": 9,
         "polarisation": "V"
       }
+    },
+    {
+      "id": 7071,
+      "fac": true,
+      "type": "AG",
+      "status": "OPERATIONAL",
+      "keeperCallsign": "M0UKF",
+      "town": "NEWPORT PAGNELL",
+      "modeCodes": [
+        "A"
+      ],
+      "tx": 145312500,
+      "repeater": "MB7IMK",
+      "rx": 145312500,
+      "ctcss": 77,
+      "txbw": 12.5,
+      "band": "2M",
+      "locator": "IO92PB",
+      "dbwErp": 7,
+      "extraDetails": {
+        "ngr": "SP8742",
+        "antennaHeight": 8,
+        "polarisation": "V"
+      }
     }
   ]
 }
