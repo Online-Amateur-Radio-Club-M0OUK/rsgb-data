@@ -29839,30 +29839,6 @@
       }
     },
     {
-      "id": 6158,
-      "fac": true,
-      "type": "AV",
-      "status": "NOT OPERATIONAL",
-      "keeperCallsign": "G7SMD",
-      "town": "LONDON",
-      "modeCodes": [
-        "A"
-      ],
-      "tx": 430837500,
-      "repeater": "GB3KX",
-      "rx": 438437500,
-      "ctcss": 82.5,
-      "txbw": 12.5,
-      "band": "70CM",
-      "locator": "IO91",
-      "dbwErp": 14,
-      "extraDetails": {
-        "ngr": "TQ3084",
-        "antennaHeight": 0,
-        "polarisation": ""
-      }
-    },
-    {
       "id": 6159,
       "fac": true,
       "type": "PX",
