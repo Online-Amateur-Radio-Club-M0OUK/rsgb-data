@@ -3768,7 +3768,7 @@
       "id": 1081,
       "fac": true,
       "type": "DM",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "G0LGJ",
       "town": "NORWICH",
       "modeCodes": [
@@ -38463,7 +38463,7 @@
       "id": 6741,
       "fac": true,
       "type": "AG",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "M9SJW",
       "town": "BUSHEY",
       "modeCodes": [
