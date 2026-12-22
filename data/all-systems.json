@@ -8576,7 +8576,7 @@
       "id": 3308,
       "fac": false,
       "type": "DM",
-      "status": "OPERATIONAL",
+      "status": "NOT OPERATIONAL",
       "keeperCallsign": "M1JCB",
       "town": "KIRKBY LONSDALE",
       "modeCodes": [
@@ -40480,7 +40480,7 @@
       "ctcss": 0,
       "txbw": 12.5,
       "band": "70CM",
-      "locator": "IO83DC20",
+      "locator": "IO83DC",
       "dbwErp": 14,
       "extraDetails": {
         "ngr": "SH8455",
