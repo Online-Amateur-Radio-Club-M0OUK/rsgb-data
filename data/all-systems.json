@@ -6001,6 +6001,30 @@
       }
     },
     {
+      "id": 2441,
+      "fac": true,
+      "type": "TV",
+      "status": "OPERATIONAL",
+      "keeperCallsign": "G8XTW",
+      "town": "LUTON BEDS",
+      "modeCodes": [
+        "T"
+      ],
+      "tx": 2440000000,
+      "repeater": "GB3TZ",
+      "rx": 2397000000,
+      "ctcss": 0,
+      "txbw": 16000,
+      "band": "13CM",
+      "locator": "IO91SV",
+      "dbwErp": 14,
+      "extraDetails": {
+        "ngr": "TL0521",
+        "antennaHeight": 20,
+        "polarisation": "H"
+      }
+    },
+    {
       "id": 2452,
       "fac": true,
       "type": "DV",
@@ -33837,7 +33861,9 @@
       "keeperCallsign": "M0DIT",
       "town": "KEIGHLEY",
       "modeCodes": [
-        "D"
+        "F",
+        "N",
+        "P"
       ],
       "tx": 144912500,
       "repeater": "MB6JT",
@@ -43824,6 +43850,30 @@
       "dbwErp": 14,
       "extraDetails": {
         "ngr": "SS9646",
+        "antennaHeight": 0,
+        "polarisation": ""
+      }
+    },
+    {
+      "id": 7049,
+      "fac": true,
+      "type": "DV",
+      "status": "OPERATIONAL",
+      "keeperCallsign": "G6CKK",
+      "town": "DETLING HILL",
+      "modeCodes": [
+        "M:1"
+      ],
+      "tx": 430812500,
+      "repeater": "GB7DV",
+      "rx": 438412500,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "70CM",
+      "locator": "JO01",
+      "dbwErp": 14,
+      "extraDetails": {
+        "ngr": "TQ8059",
         "antennaHeight": 0,
         "polarisation": ""
       }
