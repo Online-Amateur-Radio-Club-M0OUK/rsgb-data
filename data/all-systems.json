@@ -8598,7 +8598,7 @@
     },
     {
       "id": 3308,
-      "fac": false,
+      "fac": true,
       "type": "DM",
       "status": "NOT OPERATIONAL",
       "keeperCallsign": "M1JCB",
