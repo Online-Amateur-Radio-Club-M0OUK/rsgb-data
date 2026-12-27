@@ -44358,6 +44358,30 @@
         "antennaHeight": 8,
         "polarisation": "V"
       }
+    },
+    {
+      "id": 7072,
+      "fac": true,
+      "type": "AP",
+      "status": "OPERATIONAL",
+      "keeperCallsign": "MM0ROR",
+      "town": "ABERDEEN",
+      "modeCodes": [
+        "X"
+      ],
+      "tx": 439912500,
+      "repeater": "MB7UVX",
+      "rx": 439912500,
+      "ctcss": 0,
+      "txbw": 125,
+      "band": "70CM",
+      "locator": "IO87WD",
+      "dbwErp": -7,
+      "extraDetails": {
+        "ngr": "NJ9308",
+        "antennaHeight": 15,
+        "polarisation": "V"
+      }
     }
   ]
 }
