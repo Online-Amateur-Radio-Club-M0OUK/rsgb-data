@@ -8305,7 +8305,7 @@
       "id": 3201,
       "fac": true,
       "type": "DM",
-      "status": "OPERATIONAL",
+      "status": "NOT OPERATIONAL",
       "keeperCallsign": "GM7LUN",
       "town": "DUNS",
       "modeCodes": [
@@ -11487,7 +11487,7 @@
       "id": 3976,
       "fac": true,
       "type": "DM",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "G4LUE",
       "town": "BARNSLEY",
       "modeCodes": [
@@ -11560,7 +11560,7 @@
       "id": 3988,
       "fac": true,
       "type": "DM",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "G4LUE",
       "town": "BARNSLEY",
       "modeCodes": [
@@ -28998,7 +28998,7 @@
       "id": 6071,
       "fac": true,
       "type": "DM",
-      "status": "OPERATIONAL",
+      "status": "NOT OPERATIONAL",
       "keeperCallsign": "GM7LUN",
       "town": "DUNS",
       "modeCodes": [
@@ -37981,7 +37981,7 @@
       "id": 6716,
       "fac": true,
       "type": "AG",
-      "status": "OPERATIONAL",
+      "status": "REDUCED OUTPUT",
       "keeperCallsign": "MM7ONH",
       "town": "ROYBRIDGE",
       "modeCodes": [
@@ -44380,6 +44380,54 @@
       "extraDetails": {
         "ngr": "NJ9308",
         "antennaHeight": 15,
+        "polarisation": "V"
+      }
+    },
+    {
+      "id": 7075,
+      "fac": true,
+      "type": "AG",
+      "status": "NOT OPERATIONAL",
+      "keeperCallsign": "M0TEC",
+      "town": "HARLOW",
+      "modeCodes": [
+        "A"
+      ],
+      "tx": 145287500,
+      "repeater": "MB7IAM",
+      "rx": 145287500,
+      "ctcss": 118.8,
+      "txbw": 12.5,
+      "band": "2M",
+      "locator": "JO01AS",
+      "dbwErp": 7,
+      "extraDetails": {
+        "ngr": "TL4307",
+        "antennaHeight": 10,
+        "polarisation": "V"
+      }
+    },
+    {
+      "id": 7076,
+      "fac": true,
+      "type": "AP",
+      "status": "OPERATIONAL",
+      "keeperCallsign": "2E0VPX",
+      "town": "SLEAFORD",
+      "modeCodes": [
+        "X"
+      ],
+      "tx": 144800000,
+      "repeater": "MB7UHK",
+      "rx": 144800000,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "2M",
+      "locator": "IO92UX",
+      "dbwErp": 14,
+      "extraDetails": {
+        "ngr": "TF1444",
+        "antennaHeight": 10,
         "polarisation": "V"
       }
     }
