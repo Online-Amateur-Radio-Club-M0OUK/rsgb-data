@@ -8305,7 +8305,7 @@
       "id": 3201,
       "fac": true,
       "type": "DM",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "GM7LUN",
       "town": "DUNS",
       "modeCodes": [
@@ -11463,7 +11463,7 @@
       "id": 3975,
       "fac": true,
       "type": "AV",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "G4LUE",
       "town": "BARNSLEY",
       "modeCodes": [
@@ -26034,7 +26034,7 @@
       "id": 5766,
       "fac": true,
       "type": "AV",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "G4LUE",
       "town": "BARNSLEY",
       "modeCodes": [
@@ -39221,7 +39221,7 @@
       "tx": 430012500,
       "repeater": "MB7IBO",
       "rx": 430012500,
-      "ctcss": 0,
+      "ctcss": 118.8,
       "txbw": 12.5,
       "band": "70CM",
       "locator": "IO85WU",
@@ -44243,7 +44243,7 @@
       "id": 7067,
       "fac": true,
       "type": "AG",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "G1JFL",
       "town": "STOKE-ON-TRENT ",
       "modeCodes": [
