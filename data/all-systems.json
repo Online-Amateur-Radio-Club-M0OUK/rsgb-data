@@ -42778,7 +42778,7 @@
       "keeperCallsign": "M0YDG",
       "town": "WAKEFIELD",
       "modeCodes": [
-        "N"
+        "F"
       ],
       "tx": 430250000,
       "repeater": "MB5YB",
@@ -44051,7 +44051,7 @@
       "id": 7057,
       "fac": true,
       "type": "AG",
-      "status": "NOT OPERATIONAL",
+      "status": "OPERATIONAL",
       "keeperCallsign": "M7OYW",
       "town": "GRIMETHORPE",
       "modeCodes": [
@@ -44428,6 +44428,31 @@
       "extraDetails": {
         "ngr": "TF1444",
         "antennaHeight": 10,
+        "polarisation": "V"
+      }
+    },
+    {
+      "id": 7079,
+      "fac": true,
+      "type": "DG",
+      "status": "NOT OPERATIONAL",
+      "keeperCallsign": "M0IYE",
+      "town": "LINCOLN",
+      "modeCodes": [
+        "M:2",
+        "F"
+      ],
+      "tx": 431100000,
+      "repeater": "M0IYE",
+      "rx": 431100000,
+      "ctcss": 0,
+      "txbw": 12.5,
+      "band": "70CM",
+      "locator": "IO93RF",
+      "dbwErp": 7,
+      "extraDetails": {
+        "ngr": "SK9869",
+        "antennaHeight": 5,
         "polarisation": "V"
       }
     }
