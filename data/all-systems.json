@@ -42235,30 +42235,6 @@
       }
     },
     {
-      "id": 6962,
-      "fac": true,
-      "type": "AV",
-      "status": "OPERATIONAL",
-      "keeperCallsign": "MI0KAM",
-      "town": "PORTSTEWART",
-      "modeCodes": [
-        "A"
-      ],
-      "tx": 145687500,
-      "repeater": "GB3IV",
-      "rx": 145087500,
-      "ctcss": 110.9,
-      "txbw": 12.5,
-      "band": "2M",
-      "locator": "I065PE",
-      "dbwErp": 14,
-      "extraDetails": {
-        "ngr": "IC8138",
-        "antennaHeight": 6,
-        "polarisation": "V"
-      }
-    },
-    {
       "id": 6963,
       "fac": true,
       "type": "PX",
